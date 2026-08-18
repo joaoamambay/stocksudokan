@@ -12,7 +12,7 @@
    Deve terminar em "/exec".
    -------------------------------------------------------------------------- */
 const CONFIG = {
-  API_URL: 'https://script.google.com/macros/s/AKfycbye9pc5sws2wRFaILUj29RvZonyx-ciOSSVN6TRl6YZOaYbJInWQ3hXOe8cI6GPOxya/exec'
+  API_URL: 'https://script.google.com/macros/s/AKfycby5DkOUIFBgRzE1BhehrKPkZ66LmRTHOAKWzlXgY5AQWqOxiTWvBNrOErZmAdJXqB99/exec'
 };
 
 /* Estado local da aplicação (cache dos dados vindos da Sheet) */
